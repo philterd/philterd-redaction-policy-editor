@@ -43,6 +43,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The bundled schema is copied verbatim from `philterd/phisql`: the crypto settings no longer require
   an `iv`, because `CRYPTO_REPLACE` generates a per-value AES-GCM nonce.
 - Building with Java 25, which the released PhiSQL artifacts require.
+- Upgraded Spring Boot to 4.1.2, which picks up security fixes in Tomcat, Spring Framework, Jackson,
+  Micrometer, Logback, Log4j, and Apache HttpComponents.
+- Upgraded Bootstrap to 5.3.8, Apache Commons Lang to 3.21.0, and json-schema-validator to 1.5.9.
+- The Docker build now uses Maven 3.10.0.
 
 ### Removed
 - Removed the policy schema version selector and the `?version=` URL parameter.
