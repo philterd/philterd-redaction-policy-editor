@@ -22,10 +22,9 @@ run:
 build-docker:
 	docker build -t $(DOCKER_IMAGE):$(VERSION) -t $(DOCKER_IMAGE):latest . ;
 
-# Push the Docker image to DockerHub
+# Scan the Docker image and push it to DockerHub
 push-docker:
-	docker push $(DOCKER_IMAGE):$(VERSION) ;
-	docker push $(DOCKER_IMAGE):latest ;
+	IMAGE=$(DOCKER_IMAGE) ./docker-push.sh $(VERSION)
 
 # Clean the Maven build artifacts
 clean:
